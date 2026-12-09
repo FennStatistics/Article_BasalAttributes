@@ -12,3 +12,6 @@ __pycache__/
 **/API_key.py
 
 **/zz_internalMaterials/
+
+# macOS
+.DS_Store
