@@ -1315,3 +1315,8 @@ DT::datatable(wordlistAssociations, options = list(pageLength = 5))
 DT::datatable(edgelistAssociations, options = list(pageLength = 5))
 ```
 
+# Session info
+
+```{r}
+sessionInfo()
+```

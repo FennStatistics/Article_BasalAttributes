@@ -928,3 +928,9 @@ if (length(vec_delete) > 1) {
   }
 }
 ```
+
+# Session info
+
+```{r}
+sessionInfo()
+```

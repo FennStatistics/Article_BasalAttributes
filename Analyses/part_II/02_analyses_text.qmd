@@ -356,3 +356,8 @@ setwd("outputs/02_analyses_text")
 xlsx::write.xlsx2(x = tmp_dat, file = "ethicalRelevance.xlsx")
 ```
 
+# Session info
+
+```{r}
+sessionInfo()
+```

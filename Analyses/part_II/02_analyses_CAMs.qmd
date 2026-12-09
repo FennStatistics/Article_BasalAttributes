@@ -1064,3 +1064,9 @@ if (runLPA) {
         )
 }
 ```
+
+# Session info
+
+```{r}
+sessionInfo()
+```

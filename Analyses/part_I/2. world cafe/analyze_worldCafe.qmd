@@ -314,4 +314,8 @@ for **Research Area D (Societal challenges and Sustainability):**
 table(unlist(dat$toolsData))
 ```
 
+# Session info
 
+```{r}
+sessionInfo()
+```

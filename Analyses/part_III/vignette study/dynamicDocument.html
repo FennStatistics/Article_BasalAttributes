@@ -108,6 +108,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#aaaa" id="toc-aaaa" class="nav-link" data-scroll-target="#aaaa"><span class="header-section-number">6</span> aaaa</a></li>
   <li><a href="#show-data" id="toc-show-data" class="nav-link" data-scroll-target="#show-data"><span class="header-section-number">7</span> show data</a></li>
+  <li><a href="#session-info" id="toc-session-info" class="nav-link" data-scroll-target="#session-info"><span class="header-section-number">8</span> Session info</a></li>
   </ul>
 </nav>
 </div>
@@ -870,7 +871,7 @@ Cronbachs Alpha: 0.9 </code></pre>
 </div>
 </div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Parallel analysis suggests that the number of factors =  1  and the number of components =  1 
+<pre><code>Parallel analysis suggests that the number of factors =  2  and the number of components =  1 
 Vignette2 
 Number of components:  1 
 
@@ -3536,18 +3537,19 @@ Correlation matrix:</code></pre>
 </div>
 </div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Parallel analysis suggests that the number of factors =  1  and the number of components =  NA 
+<pre><code>Parallel analysis suggests that the number of factors =  2  and the number of components =  NA 
 
 Loadings:
-            ML1  
-rat_helpful 0.847
-rat_trust   0.798
-rat_buy     0.856
-rat_emotion 0.842
+            ML1    ML2   
+rat_helpful  0.831       
+rat_trust    0.826  0.275
+rat_buy      0.859  0.139
+rat_emotion  0.866 -0.298
 
-                 ML1
-SS loadings    2.798
-Proportion Var 0.700
+                 ML1   ML2
+SS loadings    2.861 0.192
+Proportion Var 0.715 0.048
+Cumulative Var 0.715 0.763
 Selecting optimal number of clusters (k):</code></pre>
 </div>
 <div class="cell-output-display">
@@ -3726,18 +3728,19 @@ Correlation matrix:</code></pre>
 </div>
 </div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Parallel analysis suggests that the number of factors =  1  and the number of components =  NA 
+<pre><code>Parallel analysis suggests that the number of factors =  2  and the number of components =  NA 
 
 Loadings:
-            ML1  
-rat_helpful 0.674
-rat_trust   0.774
-rat_buy     0.871
-rat_emotion 0.783
+            ML1    ML2   
+rat_helpful         0.795
+rat_trust    0.875       
+rat_buy      0.653  0.246
+rat_emotion  0.251  0.594
 
-                 ML1
-SS loadings    2.425
-Proportion Var 0.606
+                 ML1   ML2
+SS loadings    1.257 1.048
+Proportion Var 0.314 0.262
+Cumulative Var 0.314 0.576
 Selecting optimal number of clusters (k):</code></pre>
 </div>
 <div class="cell-output-display">
@@ -4180,6 +4183,93 @@ X-squared = 164.9, df = 12, p-value &lt; 2.2e-16</code></pre>
 <span id="cb263-8"><a href="#cb263-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb263-9"><a href="#cb263-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb263-10"><a href="#cb263-10" aria-hidden="true" tabindex="-1"></a>DT<span class="sc">::</span><span class="fu">datatable</span>(edgelistAssociations, <span class="at">options =</span> <span class="fu">list</span>(<span class="at">pageLength =</span> <span class="dv">5</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="session-info" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Session info</h1>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb264"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb264-1"><a href="#cb264-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sessionInfo</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>R version 4.5.2 (2025-10-31)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.6.2
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Europe/Berlin
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] factoextra_2.0.0    cluster_2.1.8.2     caret_7.1-0        
+ [4] lattice_0.22-9      sjPlot_2.9.0        performance_0.16.0 
+ [7] car_3.1-5           carData_3.0-6       effectsize_1.0.2   
+[10] report_0.6.4        emmeans_2.0.3       afex_1.5-1         
+[13] lme4_2.0-1          Matrix_1.7-5        ggstatsplot_0.13.6 
+[16] semPlot_1.1.8       MplusAutomation_1.2 lavaan_0.6-21      
+[19] writexl_1.5.4       psych_2.6.3         DT_0.34.0          
+[22] stargazer_5.2.3     jsonlite_2.0.0      lubridate_1.9.5    
+[25] forcats_1.0.1       stringr_1.6.0       dplyr_1.2.1        
+[28] purrr_1.2.2         readr_2.2.0         tidyr_1.3.2        
+[31] tibble_3.3.1        ggplot2_4.0.3       tidyverse_2.0.0    
+[34] pacman_0.5.1       
+
+loaded via a namespace (and not attached):
+  [1] splines_4.5.2          datawizard_1.3.0       hardhat_1.4.4         
+  [4] XML_3.99-0.23          rpart_4.1.27           fastDummies_1.7.6     
+  [7] lifecycle_1.0.5        rstatix_0.7.3          Rdpack_2.6.6          
+ [10] globals_0.19.1         MASS_7.3-65            insight_1.5.0         
+ [13] rockchalk_1.8.164      backports_1.5.1        magrittr_2.0.5        
+ [16] openxlsx_4.2.8.1       Hmisc_5.2-5            rmarkdown_2.31        
+ [19] yaml_2.3.12            otel_0.2.0             qgraph_1.9.8          
+ [22] zip_2.3.3              pbapply_1.7-4          minqa_1.2.8           
+ [25] RColorBrewer_1.1-3     abind_1.4-8            quadprog_1.5-8        
+ [28] nnet_7.3-20            ipred_0.9-16           lava_1.11             
+ [31] ggrepel_0.9.8          listenv_0.10.1         correlation_0.8.8     
+ [34] moments_0.14.1         arm_1.15-3             proto_1.0.0           
+ [37] parallelly_1.47.0      texreg_1.39.5          codetools_0.2-20      
+ [40] tidyselect_1.2.1       farver_2.1.2           stats4_4.5.2          
+ [43] base64enc_0.1-6        Formula_1.2-5          survival_3.8-6        
+ [46] iterators_1.0.14       systemfonts_1.3.2      foreach_1.5.2         
+ [49] tools_4.5.2            ragg_1.5.2             Rcpp_1.1.1            
+ [52] glue_1.8.1             prodlim_2026.03.11     mnormt_2.1.2          
+ [55] gridExtra_2.3          xfun_0.57              withr_3.0.2           
+ [58] numDeriv_2016.8-1.1    fastmap_1.2.0          boot_1.3-32           
+ [61] digest_0.6.39          mi_1.2                 timechange_0.4.0      
+ [64] R6_2.6.1               estimability_1.5.1     textshaping_1.0.5     
+ [67] colorspace_2.1-2       gtools_3.9.5           jpeg_0.1-11           
+ [70] utf8_1.2.6             generics_0.1.4         data.table_1.18.2.1   
+ [73] recipes_1.4.0          corpcor_1.6.10         class_7.3-23          
+ [76] httr_1.4.8             htmlwidgets_1.6.4      parameters_0.28.3     
+ [79] pkgconfig_2.0.3        sem_3.1-16             gtable_0.3.6          
+ [82] timeDate_4052.112      statsExpressions_1.7.4 S7_0.2.2              
+ [85] htmltools_0.5.9        scales_1.4.0           png_0.1-9             
+ [88] gower_1.0.2            reformulas_0.4.4       knitr_1.51            
+ [91] rstudioapi_0.18.0      tzdb_0.5.0             reshape2_1.4.5        
+ [94] coda_0.19-4.1          checkmate_2.3.4        nlme_3.1-169          
+ [97] nloptr_2.2.1           sjlabelled_1.2.0       parallel_4.5.2        
+[100] foreign_0.8-91         pillar_1.11.1          grid_4.5.2            
+[103] vctrs_0.7.3            ggpubr_0.6.3           OpenMx_2.22.11        
+[106] xtable_1.8-8           GPArotation_2025.3-1   htmlTable_2.5.0       
+[109] paletteer_1.7.0        evaluate_1.0.5         pbivnorm_0.6.0        
+[112] zeallot_0.2.0          gsubfn_0.7             mvtnorm_1.3-7         
+[115] cli_3.6.6              kutils_1.73            compiler_4.5.2        
+[118] rlang_1.2.0            ggsignif_0.6.4         future.apply_1.20.2   
+[121] rstantools_2.6.0       labeling_0.4.3         fdrtool_1.2.18        
+[124] rematch2_2.1.2         plyr_1.8.9             sjmisc_2.8.11         
+[127] stringi_1.8.7          pander_0.6.6           lmerTest_3.2-1        
+[130] lisrelToR_0.3          bayestestR_0.17.0      hms_1.1.4             
+[133] glasso_1.11            patchwork_1.3.2        future_1.70.0         
+[136] rbibutils_2.4.1        broom_1.0.12           igraph_2.3.0          
+[139] RcppParallel_6.2.1    </code></pre>
+</div>
 </div>
 </section>
 
