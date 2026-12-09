@@ -306,37 +306,37 @@ setwd("outputs/CFAs")
 out_V1 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v1$",
                            labelLatent = "Vignette1",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 
 #### Vignette 2
 out_V2 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v2$",
                            labelLatent = "Vignette2",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 
 #### Vignette 3
 out_V3 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v3$",
                            labelLatent = "Vignette3",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 
 #### Vignette 4
 out_V4 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v4$",
                            labelLatent = "Vignette4",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 
 #### Vignette 5
 out_V5 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v5$",
                            labelLatent = "Vignette5",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 
 #### Vignette 6
 out_V6 <- CFAstats(dataset = questionnaire_rating_wide ,
                            regularExp = "^(?!rat_mean).*_v6$",
                            labelLatent = "Vignette6",
-                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = TRUE)
+                           showPlots = TRUE, computeEFA = TRUE, computeCFA = TRUE, computeCFAMplus = FALSE)
 ```
 
 
@@ -639,7 +639,8 @@ library(car)
 
 # Step 1: Join classAssignment to the questionnaire data
 # Use PROLIFIC_PID to merge the datasets
-questionnaire_augmented <- questionnaire_rating_long
+# use one row per participant (wide format); the long format contains 6 rows per participant (one per scenario)
+questionnaire_augmented <- questionnaire_rating_wide
 
 # Step 2: Check the result
 head(questionnaire_augmented$classAssignment)  # Check if merge succeeded
@@ -654,7 +655,7 @@ leveneTest(mean_ATI ~ factor(classAssignment), data = questionnaire_augmented)
 t_test_result <- t.test(mean_ATI ~ classAssignment, data = questionnaire_augmented)
 
 
-report(t.test(questionnaire_augmented$classAssignment, questionnaire_augmented$mean_ATI, var.equal = TRUE))
+# removed: t.test(classAssignment, mean_ATI) compared class codes with ATI scores (erroneous)
 
 # Step 4: Report the t-test
 print(report(t_test_result))
@@ -899,6 +900,10 @@ print(icc)
 
 # Make sure Vignette is a factor
 questionnaire_rating_long$Vignette_ref <- factor(questionnaire_rating_long$Vignette)
+# label scenarios if still numeric (the relabeling chunk above is eval=FALSE)
+if (all(levels(questionnaire_rating_long$Vignette_ref) %in% as.character(1:6))) {
+  levels(questionnaire_rating_long$Vignette_ref) <- c("C3 + C6", "C3 + C5", "C1 + C6", "C1 + C5", "C1 + C2", "C2 + C4")
+}
 
 # Set level 6 as reference
 # questionnaire_rating_long$Vignette_ref <- relevel(questionnaire_rating_long$Vignette_ref, ref = "6")
