@@ -72,7 +72,7 @@ This research was funded by the Deutsche Forschungsgemeinschaft (DFG, German Res
 
 ## License
 
-This project is licensed under the GNU General Public License v3 (see [LICENSE](LICENSE)).
+All data, materials, and code in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0, see [LICENSE](LICENSE) and https://creativecommons.org/licenses/by/4.0/).
 
 
 ## Contact Information
