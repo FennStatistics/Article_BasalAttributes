@@ -1,0 +1,68 @@
+{
+  "title": "Data, materials and analysis code for: Using basal attributes to identify key properties of emerging technologies to increase their acceptance",
+  "upload_type": "dataset",
+  "description": "<p>Study files, materials, data and analysis pipelines accompanying the article \"Using basal attributes to identify key properties of emerging technologies to increase their acceptance\" (submitted to PLOS ONE).</p><p>The three-part study (I: expert interviews, workshop and automated literature scan yielding 32 basal attributes; II: Cognitive-Affective Maps of laypersons, N = 169, and network community detection yielding six attribute clusters; III: evaluation of six scenario texts of a hypothetical building facade system, N = 298) assesses the acceptance of emerging material systems of the Cluster of Excellence livMatS at the pre-prototype stage.</p><p>Contents: online study files (lab.js / JATOS), analysis scripts (R / Quarto, Python / Jupyter) with rendered outputs, and supplementary materials. Transcripts of the guided expert interviews (Part I) are not included.</p>",
+  "creators": [
+    {
+      "name": "Fenn, Julius",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Sölder, Paul",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Königs, Lukas",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Reuter, Lisa",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Gorki, Michael",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Conrad, Stefan",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Estadieu, Louisa",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Höfele, Philipp",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Möller, Martin",
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Kiesel, Andrea",
+      "affiliation": "University of Freiburg"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "basal attributes",
+    "technology acceptance",
+    "emerging technologies",
+    "Cognitive-Affective Maps",
+    "responsible innovation",
+    "living materials systems",
+    "community detection",
+    "scenario evaluation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/FennStatistics/Article_BasalAttributes",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}
