@@ -1,5 +1,7 @@
 # Using Basal Attributes to Identify Key Properties of Emerging Technologies to Increase Their Acceptance
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25040961.svg)](https://doi.org/10.5281/zenodo.25040961)
+
 by Julius Fenn, Paul Sölder, Lukas Königs, Lisa Reuter, Michael Gorki, Stefan Conrad, Olga Speck, Louisa Estadieu, Philipp Höfele, Martin Möller, Andrea Kiesel
 
 ---
@@ -62,6 +64,15 @@ BibTeX:
   year   = {2026},
   url    = {https://github.com/FennStatistics/Article_BasalAttributes}
 }
+```
+
+To cite the data, materials and code (archived on Zenodo; the concept DOI [10.5281/zenodo.25040961](https://doi.org/10.5281/zenodo.25040961) always resolves to the latest version):
+
+```text
+Fenn, J., Sölder, P., Königs, L., Reuter, L., Gorki, M., Conrad, S., Estadieu, L.,
+Höfele, P., Möller, M., & Kiesel, A. (2026). Data, materials and analysis code for:
+Using basal attributes to identify key properties of emerging technologies to increase
+their acceptance (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25040962
 ```
 
 
